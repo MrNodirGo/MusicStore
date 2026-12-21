@@ -1,0 +1,48 @@
+# Secrets (configure these in Render Environment settings; never bake them in)
+.env
+.env.*
+!.env.example
+cookies.txt
+*youtube*cookies*.txt
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Version control and editors
+.git
+.gitignore
+.gitattributes
+.idea/
+.vscode/
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime cache, logs and temporary media
+cache/
+*.log
+*.tmp
+*.temp
+*.part
+*.ytdl
+*.mp3
+*.m4a
+*.mp4
+*.webm
+*.opus
+*.ogg
+*.wav
+*.flac
+*.mov
+*.mkv
